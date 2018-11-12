@@ -31,3 +31,7 @@ This decentralized organization smart contract supports the following features:
 - If the organization owns some of its own shares, those shares will count as non-existent from the perspective of the vote counting rules.
 - The organization can refund the transaction fees used to execute an accepted proposal. (a maximum refunded gas price can be configured)
 - Subcontracts can be added to in effect add specialized code to the organization contract. This can be used to implement roles and budgeting.
+
+
+
+Yes, the shareholder system and the voting process could be implemented as subcontracts. That would create a nice generalization. However, for the Decentralized Organization use case I have decided not to do this because you would need to deploy multiple contracts. Also, the source code would have to be split into separate contracts. Also, transaction fees would be slightly higher because of the additional CALL's between the various contracts. In the future I will probably maintain a second repository with this generalization.
